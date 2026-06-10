@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1717156925 source:c:\users\imoe001\desktop\data structure\project3\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+
